@@ -129,6 +129,12 @@
   ],
   "conferences": [
     {
+      "title": "TPI-JEPA: Efficient Test-Point Insertion via Action-Conditioned State Prediction",
+      "authors": "Qingsong Peng, Yu Li, Tianming Ni, Zhengyuan Shi, Senling Wang, Qi Sun, Cheng Zhuo",
+      "citation": "IEEE Design, Automation and Test in Europe Conference (DATE 2027), accepted, to appear in March 2027.",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/55667342"
+    },
+    {
       "title": "BMNN-Based Local Filters for Reducing External Computation in MRP-Based Image Classification",
       "authors": "Kenta Sasagawa, Senling Wang, Hiroshi Kai, Yoshinobu Higami, Hiroshi Takahashi, Hiroyuki Yotsuyanagi",
       "citation": "14th International Conference on Intelligent Systems and Embedded Design (ISED 2026), scheduled for Dec. 2026 (accepted; in press).",

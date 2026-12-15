@@ -36,7 +36,7 @@ Dr. Senling Wang is an **Associate Professor** at Ehime University, Graduate Sch
 ## Key Content
 
 ### Publications
-- **21 journal papers, 59 international conference and workshop papers, and 49 domestic conference/technical-report papers** in the detailed publication list (including accepted and in-press papers)
+- **21 journal papers, 60 international conference and workshop papers, and 49 domestic conference/technical-report papers** in the detailed publication list (including accepted and in-press papers)
 - Covers IC testing, fault diagnosis, automotive safety, AI-chip design, and secure systems
 
 ### Teaching
