@@ -10,7 +10,7 @@ permalink: /ja/publications/
 {% assign domestic_count = site.data.publications.domestic | size %}
 
 ## 概要
-論文誌・学会誌{{ journal_count }}編、査読付き国際会議論文{{ conference_count }}編、国内会議・研究会論文{{ domestic_count }}編の計{{ journal_count | plus: conference_count | plus: domestic_count }}件を掲載しています。採択済み・印刷中の論文も含み、2026年12月の発表予定分は未発表です。研究分野は、ディペンダブルVLSIテスト、車載機能安全、チップレットシステム、AIチップ信頼性、セキュア設計です。
+論文誌・学会誌{{ journal_count }}編、査読付き国際会議・ワークショップ論文{{ conference_count }}編、国内会議・研究会論文{{ domestic_count }}編の計{{ journal_count | plus: conference_count | plus: domestic_count }}件を掲載しています。採択済み・印刷中の論文を含みます。四国支部連合大会の発表、プレプリント、審査中の原稿、学位論文はこの集計から除いています。研究分野は、ディペンダブルVLSIテスト、車載機能安全、チップレットシステム、AIチップ信頼性、セキュア設計です。
 
 ---
 
@@ -51,7 +51,7 @@ permalink: /ja/publications/
 {% endfor %}
 </ol>
 
-## 査読付き国際会議論文（{{ conference_count }}編）
+## 査読付き国際会議・ワークショップ論文（{{ conference_count }}編）
 
 <ol class="publication-list">
 {% for paper in site.data.publications.conferences %}
@@ -63,7 +63,15 @@ permalink: /ja/publications/
 
 <ol class="publication-list">
 {% for paper in site.data.publications.domestic %}
-<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}</li>
+<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}{% if paper.url %}<br><a href="{{ paper.url | escape }}">researchmap</a>{% endif %}</li>
+{% endfor %}
+</ol>
+
+## プレプリント・投稿原稿
+
+<ol class="publication-list">
+{% for paper in site.data.publications.manuscripts %}
+<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}{% if paper.url %}<br><a href="{{ paper.url | escape }}">researchmap</a>{% endif %}</li>
 {% endfor %}
 </ol>
 
@@ -73,7 +81,7 @@ permalink: /ja/publications/
 
 **Studies on Test Application at Field Test and Low Power Logic-BIST**  
 博士論文, 九州工業大学, 2014年3月  
-[HDL Handle](http://hdl.handle.net/10228/5266)
+[HDL Handle](http://hdl.handle.net/10228/5266) · [researchmap](https://researchmap.jp/senling_wang_scholar/published_papers/23326581)
 
 **Three Dimensional Integration of Semiconductors**  
 分担執筆（Chapter 8）, Springer, 2015

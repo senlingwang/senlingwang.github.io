@@ -213,6 +213,24 @@
       "url": "https://doi.org/10.1007/978-981-95-2820-2_5"
     },
     {
+      "title": "Feasibility of Temporal Processing on MRP",
+      "authors": "Kenta Sasagawa, Senling Wang, Hiroshi Takahashi",
+      "citation": "6th IEEE Workshop on AI Hardware: Test, Reliability, and Security (AI-TREATS), December 2025.",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/51915654"
+    },
+    {
+      "title": "A Boundary Scan Design with Interconnect Delay Testing and Region-based Repair for TSVs",
+      "authors": "Haruhisa Tsuruoka, Hiroyuki Yotsuyanagi, Masaki Hashizume, Senling Wang, Yoshinobu Higami, Hiroshi Kai, Hiroshi Takahashi, Tianming Ni, Xiaoqing Wen",
+      "citation": "Workshop on Emerging Test Technologies (ETT), 34th Asian Test Symposium, December 2025.",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/51915641"
+    },
+    {
+      "title": "LLM–Driven Testability Analysis for Gate-Level Circuits",
+      "authors": "Akitaka Ide, Senling Wang, Hiroshi Kai, Yoshinobu Higami, Hiroshi Takahashi",
+      "citation": "Workshop on Emerging Test Technologies (ETT), 34th Asian Test Symposium, December 2025.",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/51915619"
+    },
+    {
       "title": "Software-Defined Secure Island for Testing Chiplet Systems",
       "authors": "Hisashi Okamoto, Senling Wang, Hiroshi Kai, Hiroshi Takahashi, Yoshinobu Higami, Hiroyuki Yotsuyanagi, Tianming Ni, Tai Song, Xiaoqing Wen",
       "citation": "IEEE 34th Asian Test Symposium (ATS) (2025), pp. 61–66, doi: 10.1109/ATS66998.2025.00019.",
@@ -467,166 +485,312 @@
   ],
   "domestic": [
     {
+      "title": "Prime Agent：LLM による柔軟なタスク理解とモデル検査による形式的検証を統合した高信頼マルチロボット行動計画エージェント",
+      "authors": "葛原 知輝, 王 森岭, 高橋 瑞生, 李 河潤, 甲斐 博, 高橋 寛",
+      "citation": "第44回日本ロボット学会学術講演会（RSJ2026）, 3A3-05, 2026年9月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55667360"
+    },
+    {
+      "title": "Deep Analysis of QR Codes: Error Correction Visualization and Fake Code Detection",
+      "authors": "Atsushi Maruoka, Senling Wang, Hiroshi Kai, Hiroshi Takahashi, Masakatu Morii",
+      "citation": "IEICE Tech. Rep., 126(74), pp. 162–169, June 2026.",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55667550"
+    },
+    {
+      "title": "SAS-L2を用いたMQTT認証システムの評価",
+      "authors": "西脇弘輝, 中村凌也, 甲斐博, 王森レイ, 高橋寛",
+      "citation": "情報処理学会第88回全国大会論文集, pp. 1–2, 2026年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55667549"
+    },
+    {
+      "title": "BARTにおける行動・生体データの自動取得システムの開発",
+      "authors": "長町悟志, 中村凌也, 甲斐博, 王森レイ, 高橋寛, 木村真喜男, 中下成二, 岩津貴洋, 真鍋壮賜, 在間航也",
+      "citation": "情報処理学会第88回全国大会論文集, pp. 1–2, 2026年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55667546"
+    },
+    {
+      "title": "Development of an Automated Ransomware Decryption Process Tool for General Users",
+      "authors": "Haruka Mitsuie, Senling Wang, Hiroshi Kai, Hiroshi Takahashi, Masato Ikegami, Yusuke Sumida, Haruka Ichiyanagi, Hajime Ichihara, Motoyuki Okaniwa, Tomohisa Hasegawa, Masakatu Morii",
+      "citation": "IPSJ SIG Technical Report, 2026-CSEC-112(3), pp. 1–7, March 2026.",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55667543"
+    },
+    {
       "title": "FPGA実装したBinarized Neural Networksにおける故障注入実験および推論精度の定量的評価",
       "authors": "紙田佳祐, 甲斐 博, 王 森レイ, 高橋 寛",
       "citation": "信学技報, Vol. 125 No. 352, 13頁–18頁, 2026-2-16",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/52196096"
     },
     {
       "title": "ニアメモリアーキテクチャを用いた集合演算プロセッサにおける並列分割テスト",
       "authors": "王 子洋, 山本隆介, 王 森岭, 甲斐 博, 樋上喜信, 高橋 寛",
       "citation": "信学技報, Vol. 125, No. 262, 35頁–39頁, 2025-12-3",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/51915522"
     },
     {
       "title": "LLMを用いた論理回路のテスタビリティ解析",
       "authors": "井手秋孝, 王 森岭, 甲斐 博, 樋上喜信, 高橋 寛",
       "citation": "信学技報, Vol. 125, No. 262, 204頁–209頁, 2025-12-3",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/51915507"
     },
     {
       "title": "エッジAIシステム向け組込み型パターンマッチングアクセラレータSOPのFPGA実装と性能評価",
       "authors": "山本隆介, 髙橋佳汰, 王森レイ, 甲斐博, 高橋寛, 亀山修一, 井上克己",
       "citation": "DAシンポジウム2025 2025年9月",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/51391355"
     },
     {
       "title": "深層強化学習を用いたテストポイント挿入法に対する特徴解析",
       "authors": "佐々木翔也, 井手秋孝, 王 森レイ, 甲斐 博, 高橋 寛",
       "citation": "信学技報，Vol. 124，No. 374, 25頁–30頁，2025-2-11",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/49273091"
+    },
+    {
+      "title": "形式的検証を用いたSAS-L の安全性に関する研究",
+      "authors": "中村凌也, 清水健吾, 岡本悠, 王森レイ, 甲斐博, 高橋寛, 清水明宏",
+      "citation": "数式処理 Bulletin of JSSAC, pp. 1–4, 2024年10月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/48776774"
+    },
+    {
+      "title": "ホログラムQR コードの拡張",
+      "authors": "森 創太, 王森レイ, 甲斐 博, 高橋 寛, 森井 昌克",
+      "citation": "第23回情報科学技術フォーラム（FIT2024）, CO(001), pp. 85–90, 2024年9月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/48776759"
     },
     {
       "title": "大規模集合演算プロセッサ（SOP）のFPGA実装と高速化",
       "authors": "西川竜矢, 山本隆介, 王森レイ, 亀山修一, 甲斐博, 高橋寛, 井上克己",
       "citation": "DAシンポジウム2024論文集, Vol. 2024, 200頁-207頁, 2024-08-21",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/48785630"
     },
     {
       "title": "ワンタイムパスワード認証方式を用いたJTAGアクセス機構のスケーラビリティ向上について",
       "authors": "岡本 悠, 塩谷 晃平, 西川 竜矢, 王森 レイ, 甲斐 博, 樋上 喜信, 高橋 寛, 清水 明宏",
-      "citation": "第38回エレクトロニクス実装学術講演大会, Vol. 38, 226頁–232頁, 2025-03-01",
-      "url": null
+      "citation": "第38回エレクトロニクス実装学会春季講演大会, 14D2(3), pp. 1–4, 2024年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/46350465"
+    },
+    {
+      "title": "同期問題を考慮したSAS-L2 を用いたRFID認証プロトコル",
+      "authors": "清水 健吾, 王 森レイ, 甲斐 博, 高橋 寛, 清水 明宏",
+      "citation": "第86回全国大会講演論文集, 2024(1), pp. 609–610, 2024年3月1日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/55063825"
     },
     {
       "title": "深層強化学習によるマルチサイクルBIST向けテストポイント選定法",
       "authors": "塩谷晃平, 西川竜矢, 魏 少奇, 王 森レイ, 甲斐 博, 樋上喜信, 高橋 寛",
       "citation": "信学技報, Vol. 123, No. 389, 23頁–28頁, 2024-02-21",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/45799720"
     },
     {
       "title": "メモリズムパターンマッチングアクセラレータのFPGA実装と性能評価",
       "authors": "本田志遠, 西川竜矢, 周 細紅, 王 森レイ, 甲斐 博, 樋上喜信, 高橋 寛, 井上克己",
       "citation": "信学技報, Vol. 123, No. 260, 162頁–167頁, 2023-11-08",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/43871639"
     },
     {
       "title": "メモリ型論理再構成装置におけるニューラルネットワークの実装について",
       "authors": "笹川健太, 西川竜矢, 周 細紅, 王 森岭, 甲斐 博, 高橋 寛",
       "citation": "信学技報, Vol. 123, No. 260, 112頁–116頁, 2023-11-08",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/43871624"
+    },
+    {
+      "title": "ワンタイムパスワードによるJTAG アクセス認証アーキテクチャのFPGA 実装と機能検証",
+      "authors": "馬 竣, 岡本 悠, 魏 少奇, 王 森レイ, 甲斐 博, 高橋 寛, 清水 明宏",
+      "citation": "第37回エレクトロニクス実装学会春季講演大会, pp. 10–13, 2023年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/42015113"
     },
     {
       "title": "グラフニューラルネットワークと深層強化学習による論理回路のテストポイント選択法",
       "authors": "魏 少奇, 塩谷 晃平, 王 森レイ, 甲斐 博, 樋上 喜信, 高橋 寛",
       "citation": "信学技報, Vol. 122, No. 393, 27頁–32頁, 2023-02-21",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/42015052"
     },
     {
       "title": "軽量なワンタイムパスワード認証方式を用いたJTAGアクセス機構のFPGA実装と面積評価",
       "authors": "岡本 悠, 馬 竣, 王 森レイ, 甲斐 博, 高橋 寛, 清水明宏",
-      "citation": "信学技報, Vol. 122, No. 283, 168頁–173頁, 2022-11-21",
-      "url": null
+      "citation": "信学技報, 122(285), pp. 168–173, 2022年11月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/40444978"
+    },
+    {
+      "title": "ディープニューラルネットワークを利用したシステムに対する高効率な検証法",
+      "authors": "白石忠明, 高橋寛, WANG Senling",
+      "citation": "情報科学技術フォーラム講演論文集, 21st, pp. 269–271, 2022年",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/40543577"
+    },
+    {
+      "title": "JTAG認証機構の軽量化設計について",
+      "authors": "馬竣, 岡本悠, 王森レイ, 甲斐博, 亀山修一, 高橋寛, 清水明宏",
+      "citation": "第36回エレクトロニクス実装学会春季講演大会, pp. 212–214, 2022年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/36731103"
+    },
+    {
+      "title": "シングルボードコンピュータ上でのSAS認証方式の計算時間の評価",
+      "authors": "荻田高史郎, 甲斐博, 王森レイ, 高橋寛, 清水明宏",
+      "citation": "2022年電子情報通信学会総合大会, D-6-11, 2022年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/36731066"
     },
     {
       "title": "マルチサイクルテストにおける故障検出率の推定法",
       "authors": "中岡典弘, 王 森レイ, 樋上喜信, 高橋 寛, 岩田浩幸, 前田洋一, 松嶋 潤",
       "citation": "信学技報, Vol. 120, No. 358, 36頁–41頁，2021-01-29",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/31652846"
     },
     {
       "title": "マルチサイクルテストにおけるスキャンパターン削減指向制御ポイントの選定法",
       "authors": "環 輝, 王 森レイ, 樋上喜信, 高橋 寛, 岩田浩幸, 前田洋一, 松嶋 潤",
       "citation": "信学技報, Vol. 120, No. 236, 24頁–29頁, 2020-11-10",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/30933782"
+    },
+    {
+      "title": "ハイブリッドテストポイント挿入法のマルチサイクルテストへの適用とその性能評価",
+      "authors": "中岡典弘, 青野智己, 王 森レイ, 高橋 寛, 松嶋 潤, 岩田浩幸, 前田洋一",
+      "citation": "2020年電子情報通信学会総合大会, 2020年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/27695810"
+    },
+    {
+      "title": "メモリベース論理再構成デバイス(MRLD)における劣化状態検知のためのリングオシレータ実装",
+      "authors": "周 細紅, 王 森レイ, 樋上 喜信, 高橋 寛",
+      "citation": "第34回エレクトロニクス実装学会春季講演大会講演集, 4C1-02, 2020年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/27695756"
     },
     {
       "title": "マルチサイクルテストにおける故障検出強化のためのテストポイント挿入法",
       "authors": "青野智己, 中岡典弘, 周 細紅, 王 森レイ, 樋上喜信, 高橋 寛, 岩田浩幸, 前田洋一, 松嶋 潤",
       "citation": "信学技報, Vol. 119, No. 420, 19頁–24頁, 2020-02-19",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/27695716"
     },
     {
       "title": "確率ベース手法を用いたマルチサイクルテストにおけるキャプチャパターンの故障検出能力低下問題の解析",
       "authors": "中岡 典弘, 青野 智己, 工藤 壮司, 王 森レイ, 樋上 喜信, 高橋 寛, 岩田 浩幸, 前田 洋一, 松嶋 潤",
       "citation": "信学技報, Vol. 119, No. 282, 145頁–150頁, 2019-11-06",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/40543482"
     },
     {
       "title": "マルチサイクルテストにおける故障検出強化のためのFFトグル制御ポイントの選択法",
       "authors": "青野智己, Hanan T.Al-Awadhi, 王 森レイ, 樋上喜信, 高橋 寛, 岩田浩幸, 前田洋一, 松嶋 潤",
       "citation": "信学技報, Vol. 118, No. 456, 49頁–54頁, 2019-02-20",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/15103647"
+    },
+    {
+      "title": "enPiT-Pro Embにおける社会人教育実践とその評価",
+      "authors": "名倉正剛, 高田広章, 山本雅基, 塩見彰睦, 野口靖浩, 岡村寛之, 高橋寛, 一色正晴, WANG Senling, 甲斐博, 木下浩二, 田村晃裕, 二宮崇, 沢田篤史",
+      "citation": "第44回教育システム情報学会全国大会講演論文集, 2019年",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/37643465"
     },
     {
       "title": "論理BISTのテスト電力制御手法とTEG評価について",
       "authors": "加藤 隆明, 王 森レイ, 佐藤 康夫, 梶原 誠司",
       "citation": "信学技報, Vol. 118, No. 334, 125頁–130頁, 2018-11-28",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/26725268"
     },
     {
       "title": "メモリベース再構成デバイスMRLDにおけるブリッジ接続故障のテスト方法",
       "authors": "王 森レイ, 小川達也, 樋上喜信, 高橋 寛, 佐藤正幸, 勝 満徳, 関口象一",
       "citation": "信学技報, Vol. 117, No. 444, 61頁–66頁, 2018-02-13",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23889621"
+    },
+    {
+      "title": "スキャンベース論理BISTにおけるマルチサイクルテストの中間観測FF選出手法について (ディペンダブルコンピューティング) -- (デザインガイア2017 : VLSI設計の新しい大地)",
+      "authors": "大島 繁之, 加藤 隆明, 王 森レイ, 佐藤 康夫, 梶原 誠司",
+      "citation": "信学技報, 117(274), pp. 85–90, 2017年11月6日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23889620"
+    },
+    {
+      "title": "再構成可能デバイスMRLDのための接続欠陥テスト",
+      "authors": "小川達也, WANG S, 高橋寛, 佐藤正幸",
+      "citation": "情報科学技術フォーラム講演論文集, 16th, pp. 237–238, 2017年9月5日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/26724806"
+    },
+    {
+      "title": "論理回路の組込み自己診断に関する提案 (ディペンダブルコンピューティング)",
+      "authors": "香川 敬祐, 矢野 郁也, 王 森レイ, 樋上 喜信, 高橋 寛, 大竹 哲史",
+      "citation": "信学技報, 116(466), pp. 11–16, 2017年2月14日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886693"
+    },
+    {
+      "title": "三次元積層ICのTSV相互接続の評価容易化設計DFE : アナログバウンダリスキャンによる接続抵抗評価 (ディペンダブルコンピューティング)",
+      "authors": "亀山 修一, 王 森レイ, 高橋 寛",
+      "citation": "信学技報, 116(466), pp. 53–58, 2017年2月14日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886692"
     },
     {
       "title": "論理BISTにおけるスキャンイン電力制御手法とTEG評価",
       "authors": "加藤 隆明, 王 森レイ, 佐藤 康夫, 梶原 誠司, 温暁青",
       "citation": "DAシンポジウム2016論文集, Vol. 2016，No.15, 79頁–84頁",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/40543483"
+    },
+    {
+      "title": "D-10-2 マルチサイクルテストのためのFFの構造的評価(D-10.ディペンダブルコンピューティング,一般セッション)",
+      "authors": "門田 一樹, 濱田 宗, 王 森レイ, 樋上 喜信, 高橋 寛, 岩田 浩幸, 松嶋 潤",
+      "citation": "電子情報通信学会総合大会講演論文集, 2016(1), p. 151, 2016年3月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886695"
     },
     {
       "title": "三次元積層後のTSV抵抗の精密計測法のアナログ回路設計について",
       "authors": "王 森レイ, 香川 敬祐, 亀山 修一, 樋上 喜信，高橋 寛",
       "citation": "信学技報, Vol. 115, No. 449, 49頁–54頁, 2016-02-17",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886696"
     },
     {
       "title": "アナログバウンダリスキャンを用いた三次元積層後のTSV抵抗の精密計測法の実装について",
       "authors": "王 森レイ, 香川 敬祐, 亀山 修一, 樋上 喜信，高橋 寛",
       "citation": "信学技報, Vol. 115, No. 338, 177頁–182頁, 2015-12-01",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886698"
+    },
+    {
+      "title": "組込み自己診断におけるテストパターン系列の診断能力に関して",
+      "authors": "宮本夏規, 村上陽紀, WANG Senling, 樋上喜信, 高橋寛, 大竹哲史",
+      "citation": "情報科学技術フォーラム講演論文集, 14th, pp. 273–274, 2015年8月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23886699"
+    },
+    {
+      "title": "0‐1整数計画問題を利用した遅延故障テストの改善",
+      "authors": "門田一樹, 今村亮太, WANG Senling, 樋上喜信, 高橋寛",
+      "citation": "電子情報通信学会大会講演論文集(CD-ROM), D-10-4, 2015年2月",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23888700"
     },
     {
       "title": "IR-dropを考慮した抵抗性オープン故障の診断用パターンの選択手法",
       "authors": "王 森レイ, 井上大画, ハナン テイ・アル・アワディー, 樋上喜信, 高橋 寛",
-      "citation": "信学技報, Vol. 114, No. 446, 55頁–60頁, 2015-02-06",
-      "url": null
+      "citation": "信学技報, 114(446), pp. 55–60, 2015年2月13日",
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/34374771"
     },
     {
       "title": "低電力BIST手法におけるキャプチャ電力のTEG評価",
       "authors": "西田 敏也, 王 森レイ, 佐藤 康夫, 梶原 誠司",
       "citation": "信学技報, Vol. 114, No. 99, 21頁–26頁, 2014-06-13",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23888702"
     },
     {
       "title": "マルチサイクルBISTにおけるスキャン出力の電力低減手法",
       "authors": "王 森レイ, 佐藤 康夫, 梶原 誠司, 宮瀬 紘平",
       "citation": "信学技報, Vol. 112, No. 321, 249頁–254頁, 2012-11-19",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23888703"
     },
     {
       "title": "論理BISTの電力低減手法と評価",
       "authors": "佐藤 康夫, 王 森レイ, 加藤 隆明, 宮瀬 紘平, 梶原 誠司",
       "citation": "信学技報, Vol. 112, No. 102, 33頁–38頁, 2012-06-15",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23888704"
     },
     {
       "title": "低電力BISTにおけるシフトトグル率低減手法について",
       "authors": "加藤 隆明, 王 森レイ, 宮瀬 絋平, 佐藤 康夫, 梶原 誠司",
       "citation": "信学技報, Vol. 111, No. 435, 25頁–29頁, 2012-02-06",
-      "url": null
+      "url": "https://researchmap.jp/senling_wang_scholar/misc/23888705"
+    }
+  ],
+  "manuscripts": [
+    {
+      "title": "A Spatio-Temporal Graph Neural Networks Approach for Predicting Silent Data Corruption inducing Circuit-Level Faults.",
+      "authors": "Shaoqi Wei, Senling Wang, Hiroshi Kai, Yoshinobu Higami, Ruijun Ma, Tianming Ni, Xiaoqing Wen, Hiroshi Takahashi",
+      "citation": "CoRR, abs/2509.06289, September 2025 (preprint).",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/52915489"
+    },
+    {
+      "title": "A Flip-Flop Selection Method for Multi-Cycle Scan Test with Partial Observation in Logic BIST",
+      "authors": "Takaaki Kato, Shigeyuki Oshima, Senling Wang, Yasuo Sato, Seiji Kajihara",
+      "citation": "IEICE Transactions on Information and Systems, Special Issue on VLSI Design and CAD Algorithms (listed as under review on researchmap in October 2019).",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/19025932"
     }
   ]
 }

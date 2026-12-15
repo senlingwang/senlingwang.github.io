@@ -10,7 +10,7 @@ permalink: /en/publications/
 {% assign domestic_count = site.data.publications.domestic | size %}
 
 ## Overview
-This list contains **{{ journal_count }} journal papers, {{ conference_count }} peer-reviewed international conference papers, and {{ domestic_count }} domestic conference and technical-report papers** ({{ journal_count | plus: conference_count | plus: domestic_count }} records in total). It includes accepted and in-press papers; the December 2026 presentations are forthcoming. My research covers dependable VLSI testing, automotive functional safety, chiplet systems, AI-chip reliability, and secure design.
+This list contains **{{ journal_count }} journal papers, {{ conference_count }} peer-reviewed international conference and workshop papers, and {{ domestic_count }} domestic conference and technical-report papers** ({{ journal_count | plus: conference_count | plus: domestic_count }} records in total). The total includes accepted and in-press papers. It excludes Shikoku Section Joint Convention presentations, preprints, manuscripts under review, and the dissertation. My research covers dependable VLSI testing, automotive functional safety, chiplet systems, AI-chip reliability, and secure design.
 
 ---
 
@@ -51,7 +51,7 @@ This list contains **{{ journal_count }} journal papers, {{ conference_count }} 
 {% endfor %}
 </ol>
 
-## Peer-Reviewed International Conference Papers ({{ conference_count }})
+## Peer-Reviewed International Conference and Workshop Papers ({{ conference_count }})
 
 <ol class="publication-list">
 {% for paper in site.data.publications.conferences %}
@@ -63,7 +63,15 @@ This list contains **{{ journal_count }} journal papers, {{ conference_count }} 
 
 <ol class="publication-list">
 {% for paper in site.data.publications.domestic %}
-<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}</li>
+<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}{% if paper.url %}<br><a href="{{ paper.url | escape }}">researchmap</a>{% endif %}</li>
+{% endfor %}
+</ol>
+
+## Preprints and Submitted Manuscripts
+
+<ol class="publication-list">
+{% for paper in site.data.publications.manuscripts %}
+<li><strong>{{ paper.title | escape }}</strong><br>{{ paper.authors | escape }}<br>{{ paper.citation | escape }}{% if paper.url %}<br><a href="{{ paper.url | escape }}">researchmap</a>{% endif %}</li>
 {% endfor %}
 </ol>
 
@@ -73,7 +81,7 @@ This list contains **{{ journal_count }} journal papers, {{ conference_count }} 
 
 **Studies on Test Application at Field Test and Low Power Logic-BIST**  
 Ph.D. thesis, Kyushu Institute of Technology, March 2014  
-[HDL Handle](http://hdl.handle.net/10228/5266)
+[HDL Handle](http://hdl.handle.net/10228/5266) · [researchmap](https://researchmap.jp/senling_wang_scholar/published_papers/23326581)
 
 **Three Dimensional Integration of Semiconductors**  
 Co-authored chapter, Springer, 2015
