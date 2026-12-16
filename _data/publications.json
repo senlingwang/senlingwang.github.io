@@ -787,6 +787,12 @@
   ],
   "manuscripts": [
     {
+      "title": "LOCO: A Low-Cost SNU-Self-Resilient Latch Using an Output-Split C-Element",
+      "authors": "Ruijun Ma, Xin Chen, Xiaoqing Wen, Hui Xu, Shengnan Ye, Chuanjian Zhang, Senling Wang",
+      "citation": "CoRR, abs/2512.19292, December 2025 (preprint). DOI: 10.48550/arXiv.2512.19292",
+      "url": "https://researchmap.jp/senling_wang_scholar/published_papers/52915490"
+    },
+    {
       "title": "A Spatio-Temporal Graph Neural Networks Approach for Predicting Silent Data Corruption inducing Circuit-Level Faults.",
       "authors": "Shaoqi Wei, Senling Wang, Hiroshi Kai, Yoshinobu Higami, Ruijun Ma, Tianming Ni, Xiaoqing Wen, Hiroshi Takahashi",
       "citation": "CoRR, abs/2509.06289, September 2025 (preprint).",
